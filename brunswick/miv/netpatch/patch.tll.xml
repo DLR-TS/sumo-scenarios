@@ -65,14 +65,14 @@
 
     <!-- Hagenmarkt & Bohlweg -->
     <tlLogic id="Hagenmarkt_Bohlweg" type="actuated" programID="0" offset="0">
-        <phase duration="30" state="rrrrrrrGGGGrrrr" minDur="5" maxDur="50"/>
-        <phase duration="3"  state="rrrrrrryyyyrrrr"/>
-        <phase duration="30" state="rrrrGGrrrrrrGGg" minDur="5" maxDur="50"/>
-        <phase duration="3"  state="rrrryyrrrrrryyg"/>
-        <phase duration="8"  state="rrrrrrrGrrrrrrG" minDur="5" maxDur="50"/>
-        <phase duration="3"  state="rrrrrrryrrrrrry"/>
-        <phase duration="10" state="gGGgrrgrrrrGrrr" minDur="5" maxDur="50"/>
-        <phase duration="3"  state="yyyyrryrrrryrrr"/>
+        <phase duration="20" state="rrrrrGGrrrrGGGrG" minDur="5" maxDur="50"/>
+        <phase duration="3"  state="rrrrryyrrrryyyry"/>
+        <phase duration="6"  state="rrrrrrrGrrGrrrGr" minDur="5" maxDur="50"/>
+        <phase duration="3"  state="rrrrrrryrryrrryr"/>
+        <phase duration="21" state="GrGGrrrrGGrrrrrr" minDur="5" maxDur="50"/>
+        <phase duration="3"  state="yrGGrrrryyrrrrrr"/>
+        <phase duration="6"  state="rrGGGrrrrrrrrrrr" minDur="5" maxDur="50"/>
+        <phase duration="3"  state="rryyyrrrrrrrrrrr"/>
     </tlLogic>
 
     <!-- Sudetenstr. & Cellerstr. -->
